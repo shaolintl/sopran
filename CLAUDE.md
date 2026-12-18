@@ -1,5 +1,11 @@
 # CLAUDE.md
 
+**Redirect only.** This repository only redirects https://irina.kalderon.libal.info to https://irina.kalderon.music.
+
+The source of the website is the repository `irendek/soprano`. Make all changes there. Do not publish the site's pages from this repository, because two copies of the site compete in search results.
+
+The rest of this file describes the website as it was before the redirect.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
